@@ -1,5 +1,6 @@
 # Consumer_Complaint_Classifier-NLP-_using_BiLSTM
 
+## 📌 Project Overview
 An Intelligent Consumer Complaint Classification System built using Natural Language Processing (NLP), Deep Learning, and Bidirectional Long Short-Term Memory (BiLSTM) to automatically classify consumer complaints into appropriate product categories.
 
 An interactive Streamlit application allows users to enter complaint text and receive predicted product categories along with confidence scores.
@@ -15,7 +16,7 @@ This project develops a Deep Learning-based NLP solution using a BiLSTM model to
 
 ---
 
-## 🎯 Project Objectives
+## 🚀 Project Objectives
 
 - Automate consumer complaint classification.
 - Perform text cleaning and preprocessing.
@@ -38,7 +39,7 @@ The project uses the **Consumer Financial Protection Bureau (CFPB) Consumer Comp
 | Target Variable | Product Category |
 | Problem Type | Multi-class Classification |
 
-''' 
+---
 
 ## ⚙️ Project Workflow
 ``` 
