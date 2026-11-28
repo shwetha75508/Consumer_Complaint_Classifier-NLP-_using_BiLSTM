@@ -2,7 +2,7 @@
 
 ---
 
-#📌 Project Overview
+## 📌 Project Overview
 
 The Intelligent Customer Complaint Classification project aims to automate the process of categorizing consumer complaints using Natural Language Processing (NLP) and Deep Learning techniques.
 
@@ -10,7 +10,7 @@ The project uses a BiLSTM model to understand complaint descriptions and predict
 
 ---
 
-#🎯 Project Objectives
+## 🎯 Project Objectives
 
 - Automate consumer complaint classification.
 
