@@ -161,7 +161,10 @@ streamlit run app.py
 
 ## 👩‍💻 Author
 
-**Swetha**
+**Shweta Rani**
 
 Data Science | Python | Machine Learning | Deep Learning | NLP
 
+## 🔗 Connect With Me
+
+- **LinkedIn:** [View Project on LinkedIn](YOUR_LINKEDIN_POST_URL)
