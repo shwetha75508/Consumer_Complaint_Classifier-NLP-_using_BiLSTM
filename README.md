@@ -1,11 +1,15 @@
 # Consumer_Complaint_Classifier-NLP-_using_BiLSTM
 
+An Intelligent Consumer Complaint Classification System built using **Natural Language Processing (NLP), Deep Learning, and Bidirectional Long Short-Term Memory (BiLSTM)** to automatically classify consumer complaints into appropriate product categories.
+An interactive Streamlit application allows users to enter complaint text and receive predictions along with confidence scores.
 
-## 📌 Project Overview
+---
 
-The Consumer Complaint Classification project aims to automate the process of categorizing consumer complaints using Natural Language Processing (NLP) and Deep Learning techniques.
+## 🎯 Problem Statement
 
-The project uses a BiLSTM model to understand complaint descriptions and predict the relevant product category. An interactive Streamlit application allows users to enter complaint text and receive predictions along with confidence scores.
+Organizations receive thousands of customer complaints related to different financial products and services. Manually reviewing and categorizing these complaints is time-consuming, inefficient, and prone to human error.
+
+Therefore, an automated system is needed to analyze complaint descriptions and classify them into appropriate product categories.
 
 ---
 
@@ -158,13 +162,23 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+---
+🌐 Application Features
 
+Enter customer complaint descriptions.
+Automatically classify complaints into product categories.
+Display the predicted category.
+Show prediction confidence scores.
+Interactive and user-friendly Streamlit interface.
+
+---
 ## 👩‍💻 Author
 
 **Shweta Rani**
 
 Data Science | Python | Machine Learning | Deep Learning | NLP
 
+---
 ## 🔗 Connect With Me
 
 - **LinkedIn:** [View Project on LinkedIn](YOUR_LINKEDIN_POST_URL)
