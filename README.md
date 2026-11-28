@@ -12,15 +12,10 @@ The project uses a BiLSTM model to understand complaint descriptions and predict
 ## 🎯 Project Objectives
 
 - Automate consumer complaint classification.
-
 - Perform text cleaning and preprocessing.
-
 - Convert text into numerical sequences using Keras Tokenizer.
-
 - Develop a Deep Learning model using BiLSTM.
-
 - Predict product categories from complaint descriptions.
-
 - Build an interactive Streamlit application for real-time predictions.
 
 --- 
@@ -163,4 +158,10 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+
+## 👩‍💻 Author
+
+**Swetha**
+
+Data Science | Python | Machine Learning | Deep Learning | NLP
 
