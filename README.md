@@ -22,3 +22,43 @@ The project uses a BiLSTM model to understand complaint descriptions and predict
 - Predict product categories from complaint descriptions.
 
 - Build an interactive Streamlit application for real-time predictions.
+
+--- 
+
+## ⚙️ Project Workflow
+
+┌──────────────────────────────────┐
+│     Consumer Complaint Dataset   │
+└────────────────┬─────────────────┘
+                 ▼
+┌──────────────────────────────────┐
+│  Exploratory Data Analysis (EDA) │
+└────────────────┬─────────────────┘
+                 ▼
+┌──────────────────────────────────┐
+│          Data Cleaning           │
+└────────────────┬─────────────────┘
+                 ▼
+┌──────────────────────────────────┐
+│       Text Preprocessing         │
+└────────────────┬─────────────────┘
+                 ▼
+┌──────────────────────────────────┐
+│    Tokenization & Padding        │
+└────────────────┬─────────────────┘
+                 ▼
+┌──────────────────────────────────┐
+│       BiLSTM Model Building      │
+└────────────────┬─────────────────┘
+                 ▼
+┌──────────────────────────────────┐
+│      Model Training & Testing    │
+└────────────────┬─────────────────┘
+                 ▼
+┌──────────────────────────────────┐
+│          Model Saving            │
+└────────────────┬─────────────────┘
+                 ▼
+┌──────────────────────────────────┐
+│      Streamlit Deployment        │
+└──────────────────────────────────┘
