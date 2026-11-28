@@ -1,15 +1,17 @@
 # Consumer_Complaint_Classifier-NLP-_using_BiLSTM
 
-An Intelligent Consumer Complaint Classification System built using **Natural Language Processing (NLP), Deep Learning, and Bidirectional Long Short-Term Memory (BiLSTM)** to automatically classify consumer complaints into appropriate product categories.
-An interactive Streamlit application allows users to enter complaint text and receive predictions along with confidence scores.
+An Intelligent Consumer Complaint Classification System built using Natural Language Processing (NLP), Deep Learning, and Bidirectional Long Short-Term Memory (BiLSTM) to automatically classify consumer complaints into appropriate product categories.
+
+An interactive Streamlit application allows users to enter complaint text and receive predicted product categories along with confidence scores.
 
 ---
 
 ## 🎯 Problem Statement
-
 Organizations receive thousands of customer complaints related to different financial products and services. Manually reviewing and categorizing these complaints is time-consuming, inefficient, and prone to human error.
 
 Therefore, an automated system is needed to analyze complaint descriptions and classify them into appropriate product categories.
+
+This project develops a Deep Learning-based NLP solution using a BiLSTM model to automate complaint classification, reduce manual effort, and improve complaint management and customer support efficiency.
 
 ---
 
@@ -20,6 +22,7 @@ Therefore, an automated system is needed to analyze complaint descriptions and c
 - Convert text into numerical sequences using Keras Tokenizer.
 - Develop a Deep Learning model using BiLSTM.
 - Predict product categories from complaint descriptions.
+- Evaluate model performance using classification metrics.
 - Build an interactive Streamlit application for real-time predictions.
 
 --- 
@@ -76,16 +79,13 @@ Streamlit Deployment
 
 ## 🤖 Model Information
 
-The project uses a **Bidirectional Long Short-Term Memory (BiLSTM)** neural network for multi-class text classification.
-
-| Component | Description |
-|---|---|
-| Model Architecture | Bidirectional LSTM (BiLSTM) |
-| Technique | Natural Language Processing |
-| Tokenization | Keras Tokenizer |
-| Sequence Processing | Sequence Padding |
-| Framework | TensorFlow / Keras |
-| Task | Multi-class Text Classification |
+The project uses a Bidirectional Long Short-Term Memory (BiLSTM) neural network for multi-class text classification.
+- Model Architecture: Bidirectional LSTM (BiLSTM)
+- Technique: Natural Language Processing (NLP)
+- Tokenization: Keras Tokenizer
+- Sequence Processing: Sequence Padding
+- Framework: TensorFlow / Keras
+- Task: Multi-class Text Classification
 
 '''
 
@@ -102,19 +102,16 @@ The trained BiLSTM model achieved the following evaluation results:
 
 '''
 
-## 🛠️ Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| Python | Programming Language |
-| Pandas | Data Manipulation and Analysis |
-| NumPy | Numerical Operations |
-| Scikit-learn | Data Preprocessing and Model Evaluation |
-| TensorFlow | Deep Learning Framework |
-| Keras | BiLSTM Model Development |
-| NLP | Text Processing and Classification |
-| Streamlit | Web Application Development |
-| Joblib | Saving and Loading Preprocessing Objects |
+## 🛠️ Libraries & Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- TensorFlow
+- Keras
+- Streamlit
+- Joblib
+- Natural Language Processing (NLP)
 
 ---
 
@@ -181,4 +178,5 @@ Data Science | Python | Machine Learning | Deep Learning | NLP
 ---
 ## 🔗 Connect With Me
 
-- **LinkedIn:** [View Project on LinkedIn](YOUR_LINKEDIN_POST_URL)
+- LinkedIn: Connect with me
+- GitHub: View My GitHub Profile
