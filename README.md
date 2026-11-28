@@ -165,11 +165,11 @@ streamlit run app.py
 ---
 🌐 Application Features
 
-Enter customer complaint descriptions.
-Automatically classify complaints into product categories.
-Display the predicted category.
-Show prediction confidence scores.
-Interactive and user-friendly Streamlit interface.
+- Enter customer complaint descriptions.
+- Automatically classify complaints into product categories.
+- Display the predicted category.
+- Show prediction confidence scores.
+- Interactive and user-friendly Streamlit interface.
 
 ---
 ## 👩‍💻 Author
