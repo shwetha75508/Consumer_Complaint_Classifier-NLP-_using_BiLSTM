@@ -27,38 +27,34 @@ The project uses a BiLSTM model to understand complaint descriptions and predict
 
 ## ⚙️ Project Workflow
 
-┌──────────────────────────────────┐
-│     Consumer Complaint Dataset   │
-└────────────────┬─────────────────┘
-                 ▼
-┌──────────────────────────────────┐
-│  Exploratory Data Analysis (EDA) │
-└────────────────┬─────────────────┘
-                 ▼
-┌──────────────────────────────────┐
-│          Data Cleaning           │
-└────────────────┬─────────────────┘
-                 ▼
-┌──────────────────────────────────┐
-│       Text Preprocessing         │
-└────────────────┬─────────────────┘
-                 ▼
-┌──────────────────────────────────┐
-│    Tokenization & Padding        │
-└────────────────┬─────────────────┘
-                 ▼
-┌──────────────────────────────────┐
-│       BiLSTM Model Building      │
-└────────────────┬─────────────────┘
-                 ▼
-┌──────────────────────────────────┐
-│      Model Training & Testing    │
-└────────────────┬─────────────────┘
-                 ▼
-┌──────────────────────────────────┐
-│          Model Saving            │
-└────────────────┬─────────────────┘
-                 ▼
-┌──────────────────────────────────┐
-│      Streamlit Deployment        │
-└──────────────────────────────────┘
+Consumer Complaint Dataset
+          │
+          ▼
+Exploratory Data Analysis
+          │
+          ▼
+Data Cleaning
+          │
+          ▼
+Text Preprocessing
+          │
+          ▼
+Text Tokenization
+          │
+          ▼
+Sequence Padding
+          │
+          ▼
+BiLSTM Model Building
+          │
+          ▼
+Model Training
+          │
+          ▼
+Model Evaluation
+          │
+          ▼
+Model Saving
+          │
+          ▼
+Streamlit Deployment
