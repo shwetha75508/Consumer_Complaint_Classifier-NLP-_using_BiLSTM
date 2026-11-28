@@ -59,3 +59,18 @@ Model Saving
           ▼
 Streamlit Deployment
 ```
+
+---
+
+## 🤖 Model Information
+
+The project uses a **Bidirectional Long Short-Term Memory (BiLSTM)** neural network for multi-class text classification.
+
+| Component | Description |
+|---|---|
+| Model Architecture | Bidirectional LSTM (BiLSTM) |
+| Technique | Natural Language Processing |
+| Tokenization | Keras Tokenizer |
+| Sequence Processing | Sequence Padding |
+| Framework | TensorFlow / Keras |
+| Task | Multi-class Text Classification |
