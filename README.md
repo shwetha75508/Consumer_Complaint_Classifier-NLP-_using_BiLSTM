@@ -26,7 +26,7 @@ The project uses a BiLSTM model to understand complaint descriptions and predict
 --- 
 
 ## ⚙️ Project Workflow
-
+``` 
 Consumer Complaint Dataset
           │
           ▼
@@ -58,3 +58,4 @@ Model Saving
           │
           ▼
 Streamlit Deployment
+```
