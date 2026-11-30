@@ -89,7 +89,7 @@ def load_artifacts():
 
     tokenizer = joblib.load("tokenizer.pkl")
 
-    label_encoder = joblib.load("label_encoder(1).pkl")
+    label_encoder = joblib.load("label_encoder.pkl")
 
     max_len = joblib.load("max_len.pkl")
 
